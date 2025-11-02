@@ -1,10 +1,11 @@
 /* Main Container */
 .loginsignup {
+
   display: flex;
   justify-content: center;
   align-items: center;
   min-height: 80vh;
-  padding: 40px 20px;
+  padding: 120px 20px;
   background: linear-gradient(180deg, #fde1ff, #e1ffea22 60%);
 }
 

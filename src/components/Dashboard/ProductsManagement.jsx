@@ -1,5 +1,7 @@
 import React, { useState, useContext } from "react";
 import { ShopContext } from "../../context/ShopContext";
+import "./ProductsManagement.css";
+
 
 const ProductsManagement = () => {
   const { adminProducts, addProduct, updateProduct, deleteProduct } = useContext(ShopContext);
